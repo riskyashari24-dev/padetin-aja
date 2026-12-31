@@ -1,0 +1,6 @@
+{
+  "name": "Image Compressor",
+  "description": "Free and open-source web image compressor. Compress JPG, JPEG, PNG, and WEBP locally in your browser with reliable drag-and-drop and unchanged original filenames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
